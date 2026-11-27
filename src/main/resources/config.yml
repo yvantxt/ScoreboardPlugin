@@ -1,4 +1,3 @@
-# ScoreBoard Plugin Config by yvant_dev
 
 scoreboard:
   enabled: true
@@ -14,8 +13,8 @@ scoreboard:
         - "&eBalance: &a%vault_eco_balance%"
         - "&eOnline: &f%server_online%"
         - "&7&m---------------------"
-        - "&ediscord: &ft.me/trolleryvant"
-        - "&etelegram: &f@yvant_dev"
+        - "&ediscord: &ftrolleryvant"
+        - "&etelegram: &f@yvantx"
 
     world_nether:
       enabled: false
