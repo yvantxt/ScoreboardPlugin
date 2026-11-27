@@ -91,7 +91,7 @@ public class ScoreboardPlugin extends JavaPlugin implements Listener {
 
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
         if (!(sender instanceof Player)) {
-            sender.sendMessage(ChatColor.RED + "Players only.");
+            sender.sendMessage(ChatColor.RED + "Players only");
             return true;
         }
 
@@ -100,13 +100,13 @@ public class ScoreboardPlugin extends JavaPlugin implements Listener {
         if (args.length == 0 || args[0].equalsIgnoreCase("help") || args[0].equalsIgnoreCase("info")) {
             player.sendMessage(ChatColor.YELLOW + "/scoreboard stats on/off" + ChatColor.GRAY + " - Toggle scoreboard");
             player.sendMessage(ChatColor.YELLOW + "/scoreboard reload" + ChatColor.GRAY + " - Reload config");
-            player.sendMessage(ChatColor.DARK_GRAY + "discord: trolleryvant | telegram: yvant_dev");
+            player.sendMessage(ChatColor.DARK_GRAY + "discord: trolleryvant | telegram: yvantx");
             return true;
         }
 
         if (args[0].equalsIgnoreCase("stats")) {
             if (!player.hasPermission("scoreboard.admin")) {
-                player.sendMessage(ChatColor.RED + "You don't have permission.");
+                player.sendMessage(ChatColor.RED + "no permission");
                 return true;
             }
 
@@ -130,13 +130,13 @@ public class ScoreboardPlugin extends JavaPlugin implements Listener {
 
         if (args[0].equalsIgnoreCase("reload")) {
             if (!player.hasPermission("scoreboard.admin")) {
-                player.sendMessage(ChatColor.RED + "You don't have permission.");
+                player.sendMessage(ChatColor.RED + "no permission");
                 return true;
             }
 
             reloadConfig();
             config = getConfig();
-            player.sendMessage(ChatColor.GREEN + "Scoreboard config reloaded.");
+            player.sendMessage(ChatColor.GREEN + "reloaded");
             player.playSound(player.getLocation(), Sound.UI_BUTTON_CLICK, 1f, 1f);
             return true;
         }
