@@ -1,8 +1,8 @@
 # Scoreboard Plugin
 
-ScoreboardPlugin is a simple and lightweight plugin that shows per-world scoreboards for players.
-It supports PlaceholderAPI and allows toggling and reloading through commands.
-You can fully configure the scoreboard title and lines for each world from the config file.
+ScoreboardPlugin is a simple and lightweight plugin that shows per-world scoreboards for players
+It supports PlaceholderAPI and allows toggling and reloading through commands
+You can fully configure the scoreboard title and lines for each world from the config file
 
 # Dependencies:
 
@@ -17,12 +17,9 @@ You can fully configure the scoreboard title and lines for each world from the c
 
 - /scoreboard reload — reload the configuration (admin only)
 #
-*You need to modify from config.*
+*You need to modify from config*
 
 ![image](https://github.com/user-attachments/assets/8bef1dc9-9153-4afe-ac9b-c9e67a402b78)
 
-For support:
-
 Discord: trolleryvant
-Telegram: @yvant_dev
 
